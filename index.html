@@ -1,244 +1,380 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>Landing Page - Start Bootstrap Theme</title>
-    <!-- Favicon-->
-    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-    <!-- Bootstrap icons-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" type="text/css" />
-    <!-- Google fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,300italic,400italic,700italic" rel="stylesheet" type="text/css" />
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link href="assets/css/styles.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Viajes Peru Internacional</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="assets/css/aos.css" rel="stylesheet">
+    <link href="assets/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/css/swiper-bundle.min.css" rel="stylesheet">
+
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <style>
+
+        .hero {
+            width: 100%;
+            height: 100vh;
+            background: url('assets/img/Peru.jpg') center center;
+            background-size: cover;
+            position: relative;
+            padding: 0;
+        }
+        .hero:before {
+            content: "";
+            background: rgba(6, 12, 34, 0.8);
+            position: absolute;
+            bottom: 0;
+            top: 0;
+            left: 0;
+            right: 0;
+        }
+        .hero .container {
+            position: relative;
+            z-index: 10;
+        }
+        .section-title h2 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            position: relative;
+            color: #df1e1e;
+        }
+        .section-title h2::before {
+            content: "";
+            position: absolute;
+            display: block;
+            width: 120px;
+            height: 1px;
+            background: #ddd;
+            bottom: 1px;
+            left: calc(50% - 60px);
+        }
+        .section-title h2::after {
+            content: "";
+            position: absolute;
+            display: block;
+            width: 40px;
+            height: 3px;
+            background: #f82249;
+            bottom: 0;
+            left: calc(50% - 20px);
+        }
+        .buy-tickets .card {
+            border: none;
+            border-radius: 10px;
+            transition: all 0.3s ease-in-out;
+        }
+        .buy-tickets .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .btn-buy {
+            background: #f82249;
+            color: #fff;
+            border-radius: 50px;
+            padding: 10px 30px;
+        }
+    </style>
 </head>
-<body>
-<!-- Navigation-->
-<nav class="navbar navbar-light bg-light static-top">
-    <div class="container">
-        <a class="navbar-brand" href="#!">Start Bootstrap</a>
-        <a class="btn btn-primary" href="#signup">Sign Up</a>
-    </div>
-</nav>
-<!-- Masthead-->
-<header class="masthead" >
-    <div class="container position-relative">
-        <div class="row justify-content-center">
-            <div class="col-xl-6">
-                <div class="text-center text-white">
-                    <!-- Page heading-->
-                    <h1 class="mb-5">Generate <more></more> leads with a professional landing page!</h1>
-                    <!-- Signup form-->
-                    <!-- * * * * * * * * * * * * * * *-->
-                    <!-- * * SB Forms Contact Form * *-->
-                    <!-- * * * * * * * * * * * * * * *-->
-                    <!-- This form is pre-integrated with SB Forms.-->
-                    <!-- To make this form functional, sign up at-->
-                    <!-- https://startbootstrap.com/solution/contact-forms-->
-                    <!-- to get an API token!-->
-                    <form class="form-subscribe" id="contactForm" data-sb-form-api-token="API_TOKEN">
-                        <!-- Email address input-->
-                        <div class="row">
-                            <div class="col">
-                                <input class="form-control form-control-lg" id="emailAddress" type="email" placeholder="Email Address" data-sb-validations="required,email" />
-                                <div class="invalid-feedback text-white" data-sb-feedback="emailAddress:required">Email Address is required.</div>
-                                <div class="invalid-feedback text-white" data-sb-feedback="emailAddress:email">Email Address Email is not valid.</div>
-                            </div>
-                            <div class="col-auto"><button class="btn btn-primary btn-lg disabled" id="submitButton" type="submit">Submit</button></div>
-                        </div>
-                        <!-- Submit success message-->
-                        <!---->
-                        <!-- This is what your users will see when the form-->
-                        <!-- has successfully submitted-->
-                        <div class="d-none" id="submitSuccessMessage">
-                            <div class="text-center mb-3">
-                                <div class="fw-bolder">Form submission successful!</div>
-                                <p>To activate this form, sign up at</p>
-                                <a class="text-white" href="https://startbootstrap.com/solution/contact-forms">https://startbootstrap.com/solution/contact-forms</a>
-                            </div>
-                        </div>
-                        <!-- Submit error message-->
-                        <!---->
-                        <!-- This is what your users will see when there is-->
-                        <!-- an error submitting the form-->
-                        <div class="d-none" id="submitErrorMessage"><div class="text-center text-danger mb-3">Error sending message!</div></div>
-                    </form>
-                </div>
-            </div>
-        </div>
+
+<body class="index-page">
+
+<header id="header" class="header d-flex align-items-center fixed-top bg-dark bg-opacity-75">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+        <a href="index.html" class="logo d-flex align-items-center me-auto text-decoration-none">
+            <h1 class="sitename text-white m-0">Viajes Peru</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+            <ul class="d-flex list-unstyled m-0">
+                <li><a href="#hero" class="nav-link text-white px-3 active">Incio</a></li>
+                <li><a href="#vuelos" class="nav-link text-white px-3">Vuelos</a></li>
+
+                <li><a href="#hotels" class="nav-link text-white px-3">Hoteles</a></li>
+            </ul>
+        </nav>
+        <a class="btn btn-danger ms-3 d-none d-sm-block rounded-pill" href="#buy-tickets">Comprar vuelo</a>
     </div>
 </header>
-<!-- Icons Grid-->
-<section class="features-icons bg-light text-center">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-4">
-                <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
-                    <div class="features-icons-icon d-flex"><i class="bi-window m-auto text-primary"></i></div>
-                    <h3>Fully Responsive</h3>
-                    <p class="lead mb-0">This theme will look great on any device, no matter the size!</p>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
-                    <div class="features-icons-icon d-flex"><i class="bi-layers m-auto text-primary"></i></div>
-                    <h3>Bootstrap 5 Ready</h3>
-                    <p class="lead mb-0">Featuring the latest build of the new Bootstrap 5 framework!</p>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="features-icons-item mx-auto mb-0 mb-lg-3">
-                    <div class="features-icons-icon d-flex"><i class="bi-terminal m-auto text-primary"></i></div>
-                    <h3>Easy to Use</h3>
-                    <p class="lead mb-0">Ready to use with your own content, or customize the source files!</p>
-                </div>
+
+<main class="main">
+
+    <section id="hero" class="hero d-flex align-items-center">
+        <div class="container text-center text-white" data-aos="zoom-in" data-aos-delay="100">
+            <h2 class="display-3 fw-bold mb-4 text-white">
+                CONOCE <br>
+                <span class="text-danger">PERU</span>, VIAJA CON NOSOTROS
+            </h2>
+            <p class="lead mb-5 text-white-50" >Machu Picchu - Peru</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="paginaDeContenido1.html" class="btn btn-danger btn-lg rounded-pill px-4"> CONOCE MÁS SOBRE PERU</a>
+                <a href="paginaDeContenido2.html" class="btn btn-outline-light btn-lg rounded-pill px-4"> Comprar </a>
             </div>
         </div>
-    </div>
-</section>
-<!-- Image Showcases-->
-<section class="showcase">
-    <div class="container-fluid p-0">
-        <div class="row g-0">
-            <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('assets/img/bg-showcase-1.jpg')"></div>
-            <div class="col-lg-6 order-lg-1 my-auto showcase-text">
-                <h2>Fully Responsive Design</h2>
-                <p class="lead mb-0">When you use a theme created by Start Bootstrap, you know that the theme will look great on any device, whether it's a phone, tablet, or desktop the page will behave responsively!</p>
+    </section>
+
+    <section id="vuelos" class="py-5">
+        <div class="container" data-aos="fade-up">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Compra tu vuelo ahora</h2>
+                <p class="text-muted">Explora las mejores ofertas para viajar a los destinos más increíbles de Perú.</p>
             </div>
-        </div>
-        <div class="row g-0">
-            <div class="col-lg-6 text-white showcase-img" style="background-image: url('assets/img/bg-showcase-2.jpg')"></div>
-            <div class="col-lg-6 my-auto showcase-text">
-                <h2>Updated For Bootstrap 5</h2>
-                <p class="lead mb-0">Newly improved, and full of great utility classes, Bootstrap 5 is leading the way in mobile responsive web development! All of the themes on Start Bootstrap are now using Bootstrap 5!</p>
-            </div>
-        </div>
-        <div class="row g-0">
-            <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('assets/img/bg-showcase-3.jpg')"></div>
-            <div class="col-lg-6 order-lg-1 my-auto showcase-text">
-                <h2>Easy to Use & Customize</h2>
-                <p class="lead mb-0">Landing Page is just HTML and CSS with a splash of SCSS for users who demand some deeper customization options. Out of the box, just add your content and images, and your new landing page will be ready to go!</p>
-            </div>
-        </div>
-    </div>
-</section>
-<!-- Testimonials-->
-<section class="testimonials text-center bg-light">
-    <div class="container">
-        <h2 class="mb-5">What people are saying...</h2>
-        <div class="row">
-            <div class="col-lg-4">
-                <div class="testimonial-item mx-auto mb-5 mb-lg-0">
-                    <img class="img-fluid rounded-circle mb-3" src="assets/img/testimonials-1.jpg" alt="..." />
-                    <h5>Margaret E.</h5>
-                    <p class="font-weight-light mb-0">"This is fantastic! Thanks so much guys!"</p>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="testimonial-item mx-auto mb-5 mb-lg-0">
-                    <img class="img-fluid rounded-circle mb-3" src="assets/img/testimonials-2.jpg" alt="..." />
-                    <h5>Fred S.</h5>
-                    <p class="font-weight-light mb-0">"Bootstrap is amazing. I've been using it to create lots of super nice landing pages."</p>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="testimonial-item mx-auto mb-5 mb-lg-0">
-                    <img class="img-fluid rounded-circle mb-3" src="assets/img/testimonials-3.jpg" alt="..." />
-                    <h5>Sarah W.</h5>
-                    <p class="font-weight-light mb-0">"Thanks so much for making these free resources available to us!"</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<!-- Call to Action-->
-<section class="call-to-action text-white text-center" id="signup">
-    <div class="container position-relative">
-        <div class="row justify-content-center">
-            <div class="col-xl-6">
-                <h2 class="mb-4">Ready to get started? Sign up now!</h2>
-                <!-- Signup form-->
-                <!-- * * * * * * * * * * * * * * *-->
-                <!-- * * SB Forms Contact Form * *-->
-                <!-- * * * * * * * * * * * * * * *-->
-                <!-- This form is pre-integrated with SB Forms.-->
-                <!-- To make this form functional, sign up at-->
-                <!-- https://startbootstrap.com/solution/contact-forms-->
-                <!-- to get an API token!-->
-                <form class="form-subscribe" id="contactFormFooter" data-sb-form-api-token="API_TOKEN">
-                    <!-- Email address input-->
-                    <div class="row">
-                        <div class="col">
-                            <input class="form-control form-control-lg" id="emailAddressBelow" type="email" placeholder="Email Address" data-sb-validations="required,email" />
-                            <div class="invalid-feedback text-white" data-sb-feedback="emailAddressBelow:required">Email Address is required.</div>
-                            <div class="invalid-feedback text-white" data-sb-feedback="emailAddressBelow:email">Email Address Email is not valid.</div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="position-relative">
+                            <img src="assets/img/vuelos/lima.jpg" class="card-img-top" alt="Vuelo a Lima" style="height: 200px; object-fit: cover;">
+                            <span class="position-absolute top-0 end-0 bg-danger text-white px-3 py-1 m-2 rounded-pill small">Oferta</span>
                         </div>
-                        <div class="col-auto"><button class="btn btn-primary btn-lg disabled" id="submitButton" type="submit">Submit</button></div>
-                    </div>
-                    <!-- Submit success message-->
-                    <!---->
-                    <!-- This is what your users will see when the form-->
-                    <!-- has successfully submitted-->
-                    <div class="d-none" id="submitSuccessMessage">
-                        <div class="text-center mb-3">
-                            <div class="fw-bolder">Form submission successful!</div>
-                            <p>To activate this form, sign up at</p>
-                            <a class="text-white" href="https://startbootstrap.com/solution/contact-forms">https://startbootstrap.com/solution/contact-forms</a>
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold mb-1">Lima</h5>
+                            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-danger"></i> Capital Gastronómica</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="text-muted small">Desde</span>
+                                <span class="h4 fw-bold text-danger mb-0">$89</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-danger w-100 rounded-pill">Reservar Vuelo</a>
                         </div>
                     </div>
-                    <!-- Submit error message-->
-                    <!---->
-                    <!-- This is what your users will see when there is-->
-                    <!-- an error submitting the form-->
-                    <div class="d-none" id="submitErrorMessage"><div class="text-center text-danger mb-3">Error sending message!</div></div>
-                </form>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="position-relative">
+                            <img src="assets/img/vuelos/cusco.jpg" class="card-img-top" alt="Vuelo a Cusco" style="height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold mb-1">Cusco</h5>
+                            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-danger"></i> Ciudad Imperial</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="text-muted small">Desde</span>
+                                <span class="h4 fw-bold text-danger mb-0">$120</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-danger w-100 rounded-pill">Reservar Vuelo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="position-relative">
+                            <img src="assets/img/vuelos/arequipia.jpg" class="card-img-top" alt="Vuelo a Arequipa" style="height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold mb-1">Arequipa</h5>
+                            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-danger"></i> La Ciudad Blanca</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="text-muted small">Desde</span>
+                                <span class="h4 fw-bold text-danger mb-0">$95</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-danger w-100 rounded-pill">Reservar Vuelo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="position-relative">
+                            <img src="assets/img/vuelos/iquitos.jpg" class="card-img-top" alt="Vuelo a Iquitos" style="height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold mb-1">Iquitos</h5>
+                            <p class="text-muted small mb-3"><i class="bi bi-geo-alt-fill text-danger"></i> Corazón del Amazonas</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="text-muted small">Desde</span>
+                                <span class="h4 fw-bold text-danger mb-0">$110</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-danger w-100 rounded-pill">Reservar Vuelo</a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-</section>
-<!-- Footer-->
-<footer class="footer bg-light">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-6 h-100 text-center text-lg-start my-auto">
-                <ul class="list-inline mb-2">
-                    <li class="list-inline-item"><a href="#!">About</a></li>
-                    <li class="list-inline-item">⋅</li>
-                    <li class="list-inline-item"><a href="#!">Contact</a></li>
-                    <li class="list-inline-item">⋅</li>
-                    <li class="list-inline-item"><a href="#!">Terms of Use</a></li>
-                    <li class="list-inline-item">⋅</li>
-                    <li class="list-inline-item"><a href="#!">Privacy Policy</a></li>
-                </ul>
-                <p class="text-muted small mb-4 mb-lg-0">&copy; Your Website 2023. All Rights Reserved.</p>
+    </section>
+
+    <section id="hotels" class="py-5 bg-light">
+        <div class="container" data-aos="fade-up">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Hospedajes Destacados</h2>
+                <p class="text-muted">Descubre la comodidad y el encanto de los mejores hoteles en los destinos más visitados de Perú.</p>
             </div>
-            <div class="col-lg-6 h-100 text-center text-lg-end my-auto">
-                <ul class="list-inline mb-0">
-                    <li class="list-inline-item me-4">
-                        <a href="#!"><i class="bi-facebook fs-3"></i></a>
-                    </li>
-                    <li class="list-inline-item me-4">
-                        <a href="#!"><i class="bi-twitter fs-3"></i></a>
-                    </li>
-                    <li class="list-inline-item">
-                        <a href="#!"><i class="bi-instagram fs-3"></i></a>
-                    </li>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="assets/img/hotels/valle-hotel.jpg" class="card-img-top" alt="Hotel en Cusco" style="height: 240px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold">Palacio del Inka</h5>
+                            <div class="text-warning mb-2">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="text-muted small"><i class="bi bi-geo-alt text-danger"></i> Cusco, Centro Histórico</p>
+                            <p class="card-text small">Vive una experiencia histórica en una casona colonial con muros incas originales.</p>
+                            <a href="#" class="btn btn-sm btn-danger rounded-pill px-3">Ver detalles</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="assets/img/hotels/lima-hotel.jpg" class="card-img-top" alt="Hotel en Lima" style="height: 240px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold">Miraflores Park Ocean</h5>
+                            <div class="text-warning mb-2">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="text-muted small"><i class="bi bi-geo-alt text-danger"></i> Lima, Miraflores</p>
+                            <p class="card-text small">Despierta con la mejor vista al Océano Pacífico en el distrito más moderno.</p>
+                            <a href="#" class="btn btn-sm btn-danger rounded-pill px-3">Ver detalles</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="assets/img/hotels/valle-hotell.jpg" class="card-img-top" alt="Hotel en Valle Sagrado" style="height: 240px; object-fit: cover;">
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold">Tambo del Inka Resort</h5>
+                            <div class="text-warning mb-2">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="text-muted small"><i class="bi bi-geo-alt text-danger"></i> Urubamba, Valle Sagrado</p>
+                            <p class="card-text small">Rodeado de montañas, es el lugar perfecto para relajarse antes de ir a Machu Picchu.</p>
+                            <a href="#" class="btn btn-sm btn-danger rounded-pill px-3">Ver detalles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="buy-tickets" class="py-5">
+        <div class="container" data-aos="fade-up">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Reserva tu Pasaje</h2>
+                <p class="text-muted">Selecciona la clase que mejor se adapte a tu aventura por Perú.</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-lg-4">
+                    <div class="card h-100 p-4 text-center border-0 shadow-sm buy-tickets">
+                        <h4 class="fw-bold text-uppercase">Económica</h4>
+                        <h2 class="text-danger fw-bold">$89<span class="fs-6 text-muted"> / tramo</span></h2>
+                        <ul class="list-unstyled my-4 text-start">
+                            <li><i class="bi bi-check2 text-success me-2"></i> Objeto personal (mochila)</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i> Check-in online 24h antes</li>
+                            <li class="text-muted"><i class="bi bi-x text-danger me-2"></i> Equipaje de bodega</li>
+                            <li class="text-muted"><i class="bi bi-x text-danger me-2"></i> Selección de asiento</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-danger rounded-pill mt-auto py-2">Seleccionar</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card h-100 p-4 text-center border-danger border-2 shadow buy-tickets">
+                        <div class="position-absolute top-0 start-50 translate-middle">
+                            <span class="badge rounded-pill bg-danger px-3">MÁS POPULAR</span>
+                        </div>
+                        <h4 class="fw-bold text-uppercase mt-2">Ejecutiva</h4>
+                        <h2 class="text-danger fw-bold">$145<span class="fs-6 text-muted"> / tramo</span></h2>
+                        <ul class="list-unstyled my-4 text-start">
+                            <li><i class="bi bi-check2 text-success me-2"></i> Maleta de cabina (10kg)</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i> Equipaje de bodega (23kg)</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i> Selección de asiento</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i> Cambios permitidos</li>
+                        </ul>
+                        <a href="#" class="btn btn-danger rounded-pill mt-auto py-2">Seleccionar</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card h-100 p-4 text-center border-0 shadow-sm buy-tickets">
+                        <h4 class="fw-bold text-uppercase">Primera Clase</h4>
+                        <h2 class="text-danger fw-bold">$299<span class="fs-6 text-muted"> / tramo</span></h2>
+                        <ul class="list-unstyled my-4 text-start">
+                            <li><i class="bi bi-check2 text-success me-2"></i> 2 Maletas de bodega</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i> Embarque prioritario</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i> Acceso a Salón VIP</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i> Reembolso total</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-danger rounded-pill mt-auto py-2">Seleccionar</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+<footer id="footer" class="bg-dark text-white py-5">
+    <div class="container">
+        <div class="row gy-4">
+            <div class="col-lg-4 col-md-6 text-center text-md-start">
+                <h3 class="fw-bold text-white">Viajes <span class="text-danger">Peru</span></h3>
+                <p>Tu puerta de entrada a las maravillas del Perú. Especialistas en crear experiencias inolvidables desde los Andes hasta el Amazonas.</p>
+                <div class="social-links mt-3">
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-tiktok"></i></a>
+                    <a href="#" class="text-white fs-4"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 text-center">
+                <h5 class="fw-bold mb-3">Explorar</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#hero" class="text-white-50 text-decoration-none">Inicio</a></li>
+                    <li><a href="#vuelos" class="text-white-50 text-decoration-none">Vuelos</a></li>
+                    <li><a href="#hotels" class="text-white-50 text-decoration-none">Hoteles</a></li>
+                    <li><a href="#buy-tickets" class="text-white-50 text-decoration-none">Tarifas</a></li>
                 </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-12 text-center text-md-end">
+                <h5 class="fw-bold mb-3">Contacto</h5>
+                <p class="text-white-50 mb-1"><i class="bi bi-geo-alt text-danger me-2"></i> Av. Larco 123, Miraflores, Lima</p>
+                <p class="text-white-50 mb-1"><i class="bi bi-telephone text-danger me-2"></i> +51 987 654 321</p>
+                <p class="text-white-50"><i class="bi bi-envelope text-danger me-2"></i> info@peruvibe.com</p>
+            </div>
+        </div>
+
+        <div class="copyright border-top border-secondary pt-4 mt-4 text-center">
+            <div class="small text-white-50">
+                &copy; Copyright 2026 <strong><span>PeruVibe Travel</span></strong>. Todos los derechos reservados.
             </div>
         </div>
     </div>
 </footer>
-<!-- Bootstrap core JS-->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-<!-- Core theme JS-->
-<script src="js/scripts.js"></script>
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-<!-- * *                               SB Forms JS                               * *-->
-<!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-<script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/aos.js"></script>
+<script src="assets/js/glightbox.min.js"></script>
+<script src="assets/js/swiper-bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof AOS !== 'undefined') {
+            AOS.init({
+                duration: 1000,
+                easing: 'ease-in-out',
+                once: true,
+                mirror: false
+            });
+        }
+    });
+</script>
+
 </body>
 </html>

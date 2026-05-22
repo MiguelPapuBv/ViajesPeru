@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Descubre Perú - PeruVibe Travel</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="assets/css/aos.css" rel="stylesheet">
+    <link href="assets/css/glightbox.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --accent-color: #f82249;
+        }
+        body {
+            font-family: 'Raleway', sans-serif;
+            background-color: #f4f7fb;
+        }
+        .hero-peru {
+            width: 100%;
+            height: 60vh;
+            background: linear-gradient(rgba(6, 12, 34, 0.7), rgba(6, 12, 34, 0.7)), url('assets/img/hero-bg.jpg') center center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+        }
+        .section-title h2 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            position: relative;
+            color: #0e1b4d;
+            text-align: center;
+        }
+        .section-title h2::after {
+            content: "";
+            position: absolute;
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: var(--accent-color);
+            bottom: 0;
+            left: calc(50% - 25px);
+        }
+        .place-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .place-card:hover {
+            transform: translateY(-10px);
+        }
+        .place-img {
+            height: 250px;
+            object-fit: cover;
+        }
+        .back-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 1001;
+        }
+    </style>
+</head>
+
+<body>
+
+<a href="index.html" class="btn btn-outline-light back-btn rounded-pill">
+    <i class="bi bi-arrow-left"></i> Volver al inicio
+</a>
+
+<section class="hero-peru">
+    <div class="container" data-aos="zoom-in">
+        <h1 class="display-2 fw-bold text-white">Maravillas de <span class="text-danger">Perú</span></h1>
+        <p class="lead">Un viaje a través de la historia, la cultura y paisajes inigualables.</p>
+    </div>
+</section>
+
+<main class="py-5">
+    <div class="container" data-aos="fade-up">
+        <div class="section-title">
+            <h2>Lugares Emblemáticos</h2>
+            <p class="text-center text-muted mb-5">Explora los tesoros que hacen de Perú un destino único en el mundo.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card place-card h-100">
+                    <img src="assets/img/machu-picchu.jpg" class="card-img-top place-img" alt="Machu Picchu">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-danger">Machu Picchu</h5>
+                        <p class="small text-muted">Cusco</p>
+                        <p class="card-text">La ciudad perdida de los Incas, una de las siete maravillas del mundo moderno situada en lo alto de los Andes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card place-card h-100">
+                    <img src="assets/img/rainbow-mountain.jpg" class="card-img-top place-img" alt="Vinicunca">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-danger">Vinicunca</h5>
+                        <p class="small text-muted">Cusco</p>
+                        <p class="card-text">La impresionante Montaña de Siete Colores, un espectáculo natural único producto de la sedimentación mineral.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card place-card h-100">
+                    <img src="assets/img/peru/huacachina.jpg" class="card-img-top place-img" alt="Huacachina">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-danger">Oasis de Huacachina</h5>
+                        <p class="small text-muted">Ica</p>
+                        <p class="card-text">Un oasis natural en medio del desierto, rodeado de dunas gigantes perfectas para el sandboarding.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card place-card h-100">
+                    <img src="assets/img/peru/nazca.jpg" class="card-img-top place-img" alt="Líneas de Nazca">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-danger">Líneas de Nazca</h5>
+                        <p class="small text-muted">Nazca</p>
+                        <p class="card-text">Enigmáticos geoglifos antiguos que solo pueden ser apreciados en su totalidad desde el cielo.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card place-card h-100">
+                    <img src="assets/img/peru/titicaca.jpg" class="card-img-top place-img" alt="Lago Titicaca">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-danger">Lago Titicaca</h5>
+                        <p class="small text-muted">Puno</p>
+                        <p class="card-text">El lago navegable más alto del mundo, cuna de la civilización Inca y hogar de las islas flotantes de los Uros.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card place-card h-100">
+                    <img src="assets/img/peru/colca.jpg" class="card-img-top place-img" alt="Cañón del Colca">
+                    <div class="card-body">
+                        <h5 class="fw-bold text-danger">Cañón del Colca</h5>
+                        <p class="small text-muted">Arequipa</p>
+                        <p class="card-text">Uno de los cañones más profundos del mundo, donde el majestuoso cóndor andino reina en los cielos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="bg-dark text-white py-4 text-center">
+    <div class="container">
+        <p class="mb-0">&copy; 2026 Viajes Peru - Descubre la magia del Perú</p>
+    </div>
+</footer>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/aos.js"></script>
+<script>
+    AOS.init({ duration: 1000, once: true });
+</script>
+</body>
+
+</html>
